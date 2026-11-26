@@ -1,0 +1,11 @@
+{
+  "archive_root": "",
+  "steam_command": ["steam", "steam://open/bigpicture"],
+  "steam_background_command": ["steam", "-silent"],
+  "emulators": {
+    "GameCube": ["flatpak", "run", "org.DolphinEmu.dolphin-emu", "-b", "-e", "{game}", "-u", "{operator_dir}"],
+    "PlayStation 2": ["flatpak", "run", "net.pcsx2.PCSX2", "-fullscreen", "-batch", "{game}"],
+    "PlayStation 1": ["flatpak", "run", "org.duckstation.DuckStation", "-fullscreen", "-batch", "{game}"]
+  },
+  "engineering_history": false
+}

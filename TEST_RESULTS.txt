@@ -1,0 +1,22 @@
+test_command (test_core.TrialTests.test_command) ... ok
+test_events (test_core.TrialTests.test_events) ... ok
+test_history (test_core.TrialTests.test_history) ... ok
+test_hybrid (test_core.TrialTests.test_hybrid) ... ok
+test_multidisc (test_core.TrialTests.test_multidisc) ... ok
+test_numeric_and_article (test_core.TrialTests.test_numeric_and_article) ... ok
+test_offline (test_core.TrialTests.test_offline) ... ok
+test_ps3 (test_core.TrialTests.test_ps3) ... ok
+test_missing_and_valid_files (test_diagnostics.Tests.test_missing_and_valid_files) ... ok
+test_report_privacy_and_output (test_diagnostics.Tests.test_report_privacy_and_output) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.104s
+
+OK
+Shell and Python syntax checks passed.
+
+Chromium preview: home, active/empty carousel ordering, disabled letter folders, simulated game start/exit, recent history, diagnostics, screensaver and wake checked; no JS errors.
+Native Qt/Bazzite installation: NOT TESTED (PySide6 unavailable in build environment).
+OTB FOUNDRY // DIAGNOSTICS
+PASS: 5 | WARN: 1 | FAIL: 0 | UNKNOWN: 14 | NOT_TESTED: 7
+/tmp/otb-trial-diagnostics-test/reports/Foundry-Diagnostics-20261126-023247-439192Z.zip

@@ -1,0 +1,8 @@
+Game 60 Hz USB example               median  57.1 ms | p95  72.1 ms
+Game 60 Hz wireless example          median  62.7 ms | p95  78.4 ms
+Foundry menu 60 Hz wireless          median  42.2 ms | p95  56.2 ms
+Game 120 Hz USB example              median  36.4 ms | p95  45.3 ms
+Game 120 Hz wireless example         median  41.9 ms | p95  52.0 ms
+Foundry menu 120 Hz wireless         median  33.8 ms | p95  44.0 ms
+Command Link 60 Hz wireless          median  92.2 ms | p95 139.4 ms
+Foundry does not forward game input. Modeled serial overhead to games: 0 ms; CPU/GPU contention not modeled.
